@@ -1,0 +1,62 @@
+// Ashbanner Tactics — the three campaign maps.
+// Terrain letters are defined in config.js. Deployments are [class, col, row].
+
+export const MAPS = [
+  {
+    name: 'I. Ember Ford',
+    objective: 'Rout the ash host holding the far bank.',
+    intro: 'The river runs with fire. One bridge, five banners, no way back.',
+    grid: [
+      '....F..~..F.',
+      '..F....~....',
+      '....H..~.F..',
+      '.F.....~....',
+      '.......=....',
+      '..F....~..H.',
+      '....*..~....',
+      '.H.....~.F..',
+      '....F..~....',
+    ],
+    banner: [['knight', 1, 4], ['archer', 0, 3], ['mage', 0, 5], ['cleric', 1, 6], ['rogue', 2, 4]],
+    ash: [['husk', 9, 3], ['husk', 9, 5], ['spitter', 10, 4], ['husk', 10, 2],
+          ['shade', 11, 6], ['spitter', 11, 1]],
+  },
+  {
+    name: 'II. The Cinderwood',
+    objective: 'Survive the ambush. Kill everything that moves in the trees.',
+    intro: 'The wood burned standing. Something still hunts between the trunks.',
+    grid: [
+      'F.F..F..F.F.',
+      '.F..HH...F..',
+      '..F....F..F.',
+      'F...RR...F..',
+      '.F..RR..*...',
+      '..F....F..F.',
+      'F...**...F..',
+      '.F..HH...F..',
+      'F.F..F..F.F.',
+    ],
+    banner: [['knight', 2, 4], ['archer', 1, 3], ['mage', 1, 5], ['cleric', 2, 6], ['rogue', 3, 4]],
+    ash: [['shade', 8, 1], ['shade', 8, 7], ['husk', 9, 4], ['spitter', 10, 2],
+          ['spitter', 10, 6], ['brute', 10, 4], ['husk', 11, 4]],
+  },
+  {
+    name: "III. The Warlord's Pyre",
+    objective: 'Slay the Ash Warlord and break his host.',
+    intro: 'He waits on the ruin of the old keep, feeding the fire with your country.',
+    grid: [
+      '..F...HH..F.',
+      '.F...RRRR...',
+      '....R....R..',
+      '.H..R.** R..'.replace(' ', '.'),
+      '....R.** R..'.replace(' ', '.'),
+      '.H..R....R..',
+      '....RRRR....',
+      '.F...**...F.',
+      '..F...HH..F.',
+    ],
+    banner: [['knight', 1, 4], ['archer', 0, 2], ['mage', 0, 6], ['cleric', 1, 7], ['rogue', 2, 3]],
+    ash: [['warlord', 7, 4], ['brute', 6, 2], ['brute', 6, 6], ['spitter', 9, 1],
+          ['spitter', 9, 7], ['shade', 10, 4], ['husk', 8, 4]],
+  },
+];
